@@ -1,6 +1,6 @@
 # Portfolio Projects
 
-Organized source files and notes for analytics, dashboard, spreadsheet modeling, and decision-analysis projects. Each project folder includes the available native artifact and a short overview with its tools, scope, and known dependencies.
+Organized source files and notes for business analysis, analytics, dashboards, spreadsheet modeling, and decision-analysis projects. Each project folder includes the available artifacts and a short overview with its scope, methods, and known dependencies.
 
 ## Projects
 
@@ -12,10 +12,11 @@ Organized source files and notes for analytics, dashboard, spreadsheet modeling,
 | [Excel Business Models](excel-business-modeling/README.md) | Break-even, product-mix optimization, and scenarios |
 | [Data Analysis Exercises](data-analysis-exercises/README.md) | Housing and SAT data analysis in Excel |
 | [Party Problem Model](party-problem-analytica/README.md) | Probability-based decision modeling in Analytica |
+| [Hospital Booking BA Case Study](hospital-booking-ba-case-study/README.md) | Business requirements, process flows, user stories, and UAT for a fictional hospital appointment system |
 
 ## Before sharing
 
-Check each project README for missing source data and software requirements. Verify redistribution rights for datasets and course materials before publishing. Native files such as `.pbix`, `.twb`, `.xlsx`, `.ana`, and `.dof` require their respective desktop applications to inspect or run.
+Check each project README for missing source data and software requirements. Verify redistribution rights for datasets and course materials before publishing. Native files such as `.pbix`, `.twb`, `.xlsx`, `.ana`, and `.dof` require their respective desktop applications to inspect or run. The hospital booking case study is an illustrative scenario; its hospital and requirements are fictional.
 
 ## Repository notes
 
