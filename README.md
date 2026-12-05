@@ -13,6 +13,7 @@ Organized source files and notes for business analysis, analytics, dashboards, s
 | [Data Analysis Exercises](data-analysis-exercises/README.md) | Housing and SAT data analysis in Excel |
 | [Party Problem Model](party-problem-analytica/README.md) | Probability-based decision modeling in Analytica |
 | [Hospital Booking BA Case Study](hospital-booking-ba-case-study/README.md) | Business requirements, process flows, user stories, and UAT for a fictional hospital appointment system |
+| [TaskFlow Product Case Study](taskflow-product-case-study/README.md) | Product discovery, funnel analysis, requirements, and experiment planning for a fictional B2B SaaS |
 
 ## Before sharing
 
