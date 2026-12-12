@@ -14,10 +14,11 @@ Organized source files and notes for business analysis, analytics, dashboards, s
 | [Party Problem Model](party-problem-analytica/README.md) | Probability-based decision modeling in Analytica |
 | [Hospital Booking BA Case Study](hospital-booking-ba-case-study/README.md) | Business requirements, process flows, user stories, and UAT for a fictional hospital appointment system |
 | [TaskFlow Product Case Study](taskflow-product-case-study/README.md) | Product discovery, funnel analysis, requirements, and experiment planning for a fictional B2B SaaS |
+| [IPMS Case Study](ipms-case-study/README.md) | Procurement, inventory processes, business requirements, data model, and UAT for a fictional distribution company |
 
 ## Before sharing
 
-Check each project README for missing source data and software requirements. Verify redistribution rights for datasets and course materials before publishing. Native files such as `.pbix`, `.twb`, `.xlsx`, `.ana`, and `.dof` require their respective desktop applications to inspect or run. The hospital booking case study is an illustrative scenario; its hospital and requirements are fictional.
+Check each project README for missing source data and software requirements. Verify redistribution rights for datasets and course materials before publishing. Native files such as `.pbix`, `.twb`, `.xlsx`, `.ana`, and `.dof` require their respective desktop applications to inspect or run. The hospital booking, TaskFlow, and IPMS case studies are fictional; their data and scenarios are illustrative.
 
 ## Repository notes
 
